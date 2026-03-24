@@ -1,0 +1,143 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: League Spartan;
+}
+
+body{
+    width: 1440px;
+    /* background-color: hsl(303, 10%, 53%); */
+}
+.firstsection{
+    max-width: 1000px;
+    /* margin-top: 100px;
+    margin-right: 100px;
+    margin-bottom: 100px;
+    margin-left: 100px; */
+    margin: 100px auto;
+}
+
+.main-class{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 50px;
+}
+
+.topleft {
+
+    h1{
+        color: hsl(300, 43%, 22%);
+        font-size: 32px;
+        margin-bottom: 15px;
+    }
+
+    p{
+        color: hsl(303, 10%, 53%);
+    }
+
+    width: 400px;
+}
+
+.topright{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.rating{
+    background-color: hsl(303, 10%, 53%);
+    padding: 12px 20px;
+    border-radius: 8px;
+    font-size: 14px;
+}
+
+.rating:nth-child(2) {
+    margin-left: 20px;
+}
+.rating:nth-child(3) {
+    margin-left: 40px;
+}
+
+.box{
+    display: flex;
+    gap: 20px;
+}
+
+.firstbox{
+    background-color: hsl(300, 43%, 22%);
+    color: white;
+    padding: 25px;
+    border-radius: 10px;
+    flex: 1;
+}
+
+.secondbox{
+    background-color: hsl(300, 43%, 22%);
+    color: white;
+    padding: 25px;
+    border-radius: 10px;
+    flex: 1;
+}
+
+.thirdbox{
+    background-color: hsl(300, 43%, 22%);
+    color: white;
+    padding: 25px;
+    border-radius: 10px;
+    flex: 1;
+}
+
+.colton{
+    display: flex;
+    align-items: center;
+    margin-bottom: 15px;
+
+    img{
+        width: 40px;
+        height: 40px;
+        border-radius: 50%;
+        margin-right: 10px;
+    }
+}
+
+h3{
+        font-size: 14px;
+    }
+
+    span{
+        font-size: 12px;
+        color: hsl(333, 80%, 67%);
+    }
+
+.irene{
+    display: flex;
+    align-items: center;
+    margin-bottom: 15px;
+
+    img{
+        width: 40px;
+        height: 40px;
+        border-radius: 50%;
+        margin-right: 10px;
+    }
+}
+
+.anne{
+    display: flex;
+    align-items: center;
+    margin-bottom: 15px;
+
+    img{
+        width: 40px;
+        height: 40px;
+        border-radius: 50%;
+        margin-right: 10px;
+    }
+}
+
+p{
+    font-size: 13px;
+    line-height: 1.6;
+}
